@@ -1,0 +1,14 @@
+{
+  "jit": "off",
+  "time": "2026-12-14T12:58:28.200597+03:00",
+  "type": "environment",
+  "fsync": "on",
+  "repeats": 7,
+  "version": "PostgreSQL 18.4 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit",
+  "encoding": "UTF8",
+  "pgcrypto": "1.4",
+  "work_mem": "4MB",
+  "block_size": "8192",
+  "shared_buffers": "128MB",
+  "parallel_workers": "0"
+}

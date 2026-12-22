@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+.env
+.env.*
+*.pem
+*.key
+.pgpass
+*.log
+*.docx
+*.pdf
+*.mp4
+*.mov
+*.mkv
+*.webm
